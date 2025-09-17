@@ -4,7 +4,7 @@
 	<listeners>
 		<listener class-name="org.Appium.TestUtills.Listener"></listener>
 	</listeners>
-  <test thread-count="5" name="EndToEndTesting">
+  <test thread-count="1" name="EndToEndTesting">
     <classes>
       <class name="Appium.practice.Endtoend"/>
     </classes>

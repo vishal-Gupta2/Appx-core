@@ -8,10 +8,10 @@
     <classes>
       <class name="Appium.practice.Endtoend">
         <methods>
-          <include name="Test" invocation-numbers="1"/>
           <include name="startServer"/>
-          <include name="startActivity"/>
           <include name="stopServer"/>
+          <include name="myCourse" invocation-numbers="0"/>
+          <include name="startActivity"/>
         </methods>
       </class> <!-- Appium.practice.Endtoend -->
     </classes>

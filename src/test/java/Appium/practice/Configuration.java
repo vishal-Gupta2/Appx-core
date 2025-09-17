@@ -6,8 +6,12 @@ import java.io.IOException;
 import java.net.URISyntaxException;
 import java.util.Properties;
 
+import org.openqa.selenium.JavascriptExecutor;
 import org.testng.annotations.AfterClass;
+import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeClass;
+
+import com.google.common.collect.ImmutableMap;
 
 import Android.utils.AndroidAction;
 import io.appium.java_client.android.AndroidDriver;
@@ -34,10 +38,12 @@ public class Configuration extends AndroidAction{
 		
 		UiAutomator2Options options = new UiAutomator2Options();
 		options.setDeviceName(prop.getProperty("deviceName"));
-		options.setApp(System.getProperty("user.dir")+"\\Resources\\General-Store.apk");
+		options.setApp(System.getProperty("user.dir")+"\\Resources\\appx_core_app.apk");
 		driver = new AndroidDriver(service.getUrl(), options);
 		
 	}
+	
+	
 	
 	@AfterClass
 	public void stopServer() {
